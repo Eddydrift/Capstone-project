@@ -1,0 +1,11 @@
+step,rows_affected,reason
+standardize_column_names,0,Creates predictable snake_case names for code.
+remove_exact_duplicates,40,Prevents duplicate loan records from being counted twice.
+parse_application_date,50,Blanks and malformed dates become NaT instead of false dates.
+original_blank_application_date,30,These records cannot be assigned to a month without inventing a date.
+parse_currency_columns,0,Money strings become numeric amounts; legitimate negative profit is preserved.
+normalize_industry,64,Standardizes case/spacing and maps known misspellings to valid industries.
+label_missing_region,128,Preserves loans while making missing geography visible.
+fill_missing_credit_score,91,Uses the clean-data median and preserves a flag for transparency.
+replace_impossible_employee_placeholder,3,9999 is treated as missing rather than a real employee count.
+final_clean_rows,4960,Rows remaining after documented cleaning steps.
